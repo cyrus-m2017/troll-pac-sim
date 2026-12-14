@@ -1,0 +1,41 @@
+{
+    "transparency16": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true
+    },
+    "tile1": {
+        "data": "hwQQABAAAAAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIg==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile"
+    },
+    "tile2": {
+        "data": "hwQQABAAAACIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile0"
+    },
+    "level1": {
+        "id": "level1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMDAwMTAwMDAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwMzAzMDMwMzAzMDMwMzAzMDMwMzAzMDMwMzAzMDMwMzAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDEwMTAxMDUwNTA4MDUwNTA1MDUwNTA1MDUwNzA1MDUwNTA2MDUwNjA2MDYwNjA1MDUwNjA2MDYwNjA1MDUwNjA1MDYwNTA1MDUwNTA2MDUwNTA2MDUwNTA1MDUwNTA1MDUwNjA1MDcwNTA1MDYwNTA2MDYwNTA1MDUwNTA1MDUwNTA1MDUwNTA1MDUwNjA1MDYwNTA1MDUwNTA1MDUwNjA1MDYwNTA2MDUwNTA2MDUwNTA1MDUwNjA1MDUwNTA2MDUwNzA1MDYwNTA2MDYwNTA1MDUwNTA2MDYwNTA2MDUwNTA2MDUwNjA1MDYwNTA1MDUwNjA1MDUwNTA2MDYwNTA1MDUwNTA2MDUwNjA1MDUwNTA1MDUwNTA1MDUwNjA1MDUwNjA1MDYwNzA2MDYwNjA2MDYwNTA1MDUwNTA2MDUwNTA2MDUwNjA1MDUwNTA1MDUwNTA1MDUwNTA1MDYwNTA2MDYwNTA2MDUwNTA1MDYwNTA1MDYwNjA2MDYwNjA1MDcwNTA1MDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMjIyMjIyMjIyMjIyMjIyMjAwMDAwMDAwMDAwMDAwMDIyMjIyMDAyMjIyMDAwMjAwMDAyMDAwMDIwMDAwMDAwMjAwMDAyMDAyMDAwMDAwMDAwMDIwMjAwMDAwMDAwMjAyMDIyMDAwMDAwMjAwMDIwMjAyMjIwMDAwMjIyMDAwMDIwMjAyMDAwMjAwMjIwMDAwMDIwMjAwMDAwMDIwMDAwMjAyMjIyMDAyMDAyMDAwMDIwMjAwMDAwMDAwMDAyMDAyMDIwMDAyMjAyMjIyMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.builtin.brick",
+            "sprites.builtin.crowd7",
+            "sprites.builtin.crowd5",
+            "sprites.builtin.crowd4",
+            "sprites.skillmap.islandTile4",
+            "sprites.builtin.forestTiles12",
+            "myTiles.tile1",
+            "myTiles.tile2"
+        ],
+        "displayName": "level1"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
